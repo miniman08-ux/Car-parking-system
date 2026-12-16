@@ -122,11 +122,4 @@ with tab3:
     else:
         st.info("No parking records available yet.")
 
-# FOOTER
-
-st.divider()
-
-st.caption(
-    "Parking Management System | Python, Streamlit and SQLite"
-)
 
