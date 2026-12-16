@@ -15,10 +15,7 @@ from parking import (
     exit_vehicle
 )
 
-
-# ---------------------------
 # APPLICATION SETUP
-# ---------------------------
 
 create_database()
 
@@ -33,10 +30,7 @@ st.write("Manage vehicle entry, exit, parking fees and available spaces.")
 
 st.divider()
 
-
-# ---------------------------
 # DASHBOARD
-# ---------------------------
 
 occupied = get_occupied_spaces()
 available = get_available_spaces()
@@ -49,10 +43,7 @@ col3.metric("Available Spaces", available)
 
 st.divider()
 
-
-# ---------------------------
 # NAVIGATION
-# ---------------------------
 
 tab1, tab2, tab3 = st.tabs([
     "Vehicle Entry",
@@ -60,10 +51,7 @@ tab1, tab2, tab3 = st.tabs([
     "Parking History"
 ])
 
-
-# ---------------------------
 # VEHICLE ENTRY
-# ---------------------------
 
 with tab1:
     st.header("Register Vehicle Entry")
@@ -83,10 +71,7 @@ with tab1:
         else:
             st.error(message)
 
-
-# ---------------------------
 # VEHICLE EXIT
-# ---------------------------
 
 with tab2:
     st.header("Register Vehicle Exit")
@@ -107,9 +92,8 @@ with tab2:
             st.error(message)
 
 
-# ---------------------------
 # PARKING HISTORY
-# ---------------------------
+
 
 with tab3:
     st.header("Parking History")
@@ -138,10 +122,7 @@ with tab3:
     else:
         st.info("No parking records available yet.")
 
-
-# ---------------------------
 # FOOTER
-# ---------------------------
 
 st.divider()
 
