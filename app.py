@@ -28,7 +28,7 @@ st.set_page_config(
     layout="wide"
 )
 
-st.title("🚗 Parking Management System")
+st.title("--Parking Management System--")
 st.write("Manage vehicle entry, exit, parking fees and available spaces.")
 
 st.divider()
